@@ -27,7 +27,7 @@ Things that should NEVER enter git:
 - `__pycache__` folder
 - `.env` file
 - Datasets, especially patient / medical data - **regardless of format** (also CSV, JSON, etc.)
-- Model weights and checkpoints (e.g. `.pt`, `.pth`, `.ckpt`, `.onnx`)
+- Model weights and checkpoints (e.g. `.pt`, `.pth`, `.ckpt`, `.onnx`) - keep them on [Hugging Face](huggingface.md) instead
 - Other binary files (e.g. zip, spreadsheets, DICOM)
 	- Exception: images used for documentation (e.g. readme, code documentation) - but be conservative with their amount.
 
